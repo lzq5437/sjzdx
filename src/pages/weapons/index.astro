@@ -1,0 +1,33 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const { loadYAML } = await import('../../data/utils');
+const data = loadYAML('src/data/weapons.yaml');
+const categories = Object.entries(data);
+const catLabels = { assault_rifles: '突击步枪', smgs: '冲锋枪', dmrs: '精确射手步枪', shotguns: '霰弹枪', lmgs: '轻机枪', pistols: '手枪' };
+---
+
+<Layout title="武器库" description="三角洲行动全武器数据，包括突击步枪、冲锋枪、射手步枪等">
+  <h1 class="text-3xl font-bold mb-6">武器库</h1>
+  {categories.map(([key, weapons]) => (
+    <section class="mb-10">
+      <h2 class="text-xl font-bold mb-3 border-b pb-2">{catLabels[key] || key}（{weapons.length}）</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {weapons.map((w) => (
+          <a href={`/weapons/${w.id}`} class="bg-white p-4 rounded-xl shadow-sm border hover:shadow-md transition">
+            <div class="flex items-center justify-between">
+              <span class="text-lg font-bold">{w.name}</span>
+              <span class="text-xs bg-surface-100 px-2 py-0.5 rounded">{w.caliber}</span>
+            </div>
+            <div class="mt-2 grid grid-cols-2 gap-2 text-sm text-surface-600">
+              <span>伤害 {w.damage}</span>
+              <span>射速 {w.fire_rate}</span>
+              <span>射程 {w.effective_range}m</span>
+              <span>弹容量 {w.mag_capacity}</span>
+            </div>
+            <div class="mt-1 text-xs text-surface-500">{w.desc}</div>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</Layout>

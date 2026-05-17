@@ -1,0 +1,32 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+<Layout title="攻略文章" description="三角洲行动攻略合集">
+  <h1 class="text-3xl font-bold mb-6">攻略文章</h1>
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="md:col-span-1 space-y-3">
+      <h2 class="font-bold text-sm uppercase tracking-wider text-surface-500">分类</h2>
+      <a href="/guides/beginner" class="block text-sm hover:text-primary-600">新手入门</a>
+      <a href="/guides/quests" class="block text-sm hover:text-primary-600">任务攻略</a>
+      <a href="/guides/loadouts" class="block text-sm hover:text-primary-600">配装推荐</a>
+      <a href="/guides/updates" class="block text-sm hover:text-primary-600">版本更新</a>
+    </div>
+    <div class="md:col-span-3 space-y-4">
+      <a href="/guides/beginner/quickstart" class="block bg-white p-5 rounded-xl shadow-sm border hover:shadow-md transition">
+        <div class="text-xs text-primary-600 font-medium mb-1">新手入门</div>
+        <div class="font-bold text-lg">三角洲行动快速入门指南</div>
+        <div class="text-sm text-surface-600 mt-1">模式介绍、基础操作、资源配置一站式教程</div>
+      </a>
+      <a href="/guides/loadouts/m4a1-build" class="block bg-white p-5 rounded-xl shadow-sm border hover:shadow-md transition">
+        <div class="text-xs text-primary-600 font-medium mb-1">配装推荐</div>
+        <div class="font-bold text-lg">M4A1 主流配装方案</div>
+        <div class="text-sm text-surface-600 mt-1">三套不同风格的 M4A1 配件搭配详解</div>
+      </a>
+      <a href="/guides/quests/3x3" class="block bg-white p-5 rounded-xl shadow-sm border hover:shadow-md transition">
+        <div class="text-xs text-primary-600 font-medium mb-1">任务攻略</div>
+        <div class="font-bold text-lg">3×3 安全箱任务攻略</div>
+        <div class="text-sm text-surface-600 mt-1">全流程解析，轻松拿到 3×3 安全箱</div>
+      </a>
+    </div>
+  </div>
+</Layout>

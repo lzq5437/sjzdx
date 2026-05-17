@@ -1,0 +1,210 @@
+assault_rifles:
+  - id: m4a1
+    name: M4A1
+    type: 突击步枪
+    damage: 28
+    fire_rate: 750
+    effective_range: 50
+    mag_capacity: 30
+    vertical_recoil: 42
+    horizontal_recoil: 38
+    caliber: 5.56x45mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 均衡的全面步枪，新手首选
+  - id: ak47
+    name: AK-47
+    type: 突击步枪
+    damage: 34
+    fire_rate: 600
+    effective_range: 55
+    mag_capacity: 30
+    vertical_recoil: 58
+    horizontal_recoil: 45
+    caliber: 7.62x39mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 高伤害高后座，中距离压制利器
+  - id: scar_h
+    name: SCAR-H
+    type: 突击步枪
+    damage: 38
+    fire_rate: 550
+    effective_range: 60
+    mag_capacity: 20
+    vertical_recoil: 62
+    horizontal_recoil: 48
+    caliber: 7.62x51mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 重口径高伤害，精准射手风格
+  - id: g36c
+    name: G36C
+    type: 突击步枪
+    damage: 29
+    fire_rate: 720
+    effective_range: 45
+    mag_capacity: 30
+    vertical_recoil: 38
+    horizontal_recoil: 35
+    caliber: 5.56x45mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 紧凑轻便，近距离高机动
+  - id: ak74
+    name: AKS-74U
+    type: 突击步枪
+    damage: 30
+    fire_rate: 650
+    effective_range: 40
+    mag_capacity: 30
+    vertical_recoil: 48
+    horizontal_recoil: 42
+    caliber: 5.45x39mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 紧凑型卡宾枪，平衡之选
+  - id: m7
+    name: M7
+    type: 突击步枪
+    damage: 32
+    fire_rate: 700
+    effective_range: 52
+    mag_capacity: 30
+    vertical_recoil: 44
+    horizontal_recoil: 40
+    caliber: 6.8x43mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 新口径突击步枪，性能全面
+smgs:
+  - id: mp5
+    name: MP5
+    type: 冲锋枪
+    damage: 24
+    fire_rate: 800
+    effective_range: 25
+    mag_capacity: 30
+    vertical_recoil: 28
+    horizontal_recoil: 24
+    caliber: 9x19mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 经典冲锋枪，近战低后座
+  - id: vector
+    name: Vector
+    type: 冲锋枪
+    damage: 26
+    fire_rate: 1100
+    effective_range: 20
+    mag_capacity: 25
+    vertical_recoil: 45
+    horizontal_recoil: 52
+    caliber: .45 ACP
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 极高射速，贴脸秒杀
+  - id: mp7
+    name: MP7
+    type: 冲锋枪
+    damage: 22
+    fire_rate: 950
+    effective_range: 30
+    mag_capacity: 40
+    vertical_recoil: 30
+    horizontal_recoil: 28
+    caliber: 4.6x30mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 高穿深冲锋枪，中近距离利器
+  - id: p90
+    name: P90
+    type: 冲锋枪
+    damage: 21
+    fire_rate: 900
+    effective_range: 28
+    mag_capacity: 50
+    vertical_recoil: 32
+    horizontal_recoil: 30
+    caliber: 5.7x28mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 大弹鼓续航，火力压制
+dmrs:
+  - id: m14
+    name: M14
+    type: 精确射手步枪
+    damage: 48
+    fire_rate: 400
+    effective_range: 80
+    mag_capacity: 20
+    vertical_recoil: 68
+    horizontal_recoil: 50
+    caliber: 7.62x51mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 半自动精确射击，中远距离压制
+  - id: mini14
+    name: Mini-14
+    type: 精确射手步枪
+    damage: 42
+    fire_rate: 450
+    effective_range: 75
+    mag_capacity: 20
+    vertical_recoil: 52
+    horizontal_recoil: 40
+    caliber: 5.56x45mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 轻便快速连狙
+shotguns:
+  - id: m870
+    name: M870
+    type: 霰弹枪
+    damage: 96
+    fire_rate: 60
+    effective_range: 10
+    mag_capacity: 6
+    vertical_recoil: 70
+    horizontal_recoil: 30
+    caliber: 12 Gauge
+    slots: [枪口, 护木, 枪托, 瞄具]
+    desc: 泵动霰弹枪，一击必杀
+  - id: saiga12
+    name: Saiga-12
+    type: 霰弹枪
+    damage: 84
+    fire_rate: 200
+    effective_range: 12
+    mag_capacity: 8
+    vertical_recoil: 72
+    horizontal_recoil: 32
+    caliber: 12 Gauge
+    slots: [枪口, 护木, 握把, 枪托, 瞄具, 弹匣]
+    desc: 半自动霰弹枪，连发压制
+lmgs:
+  - id: m249
+    name: M249 SAW
+    type: 轻机枪
+    damage: 30
+    fire_rate: 700
+    effective_range: 55
+    mag_capacity: 100
+    vertical_recoil: 62
+    horizontal_recoil: 55
+    caliber: 5.56x45mm
+    slots: [枪口, 护木, 握把, 枪托, 瞄具]
+    desc: 班用机枪，弹链压制
+pistols:
+  - id: g18c
+    name: G18C
+    type: 手枪
+    damage: 22
+    fire_rate: 900
+    effective_range: 15
+    mag_capacity: 18
+    vertical_recoil: 48
+    horizontal_recoil: 42
+    caliber: 9x19mm
+    slots: [枪口, 瞄具, 弹匣]
+    desc: 全自动手枪，紧急近战
+  - id: deagle
+    name: Desert Eagle
+    type: 手枪
+    damage: 48
+    fire_rate: 200
+    effective_range: 25
+    mag_capacity: 7
+    vertical_recoil: 72
+    horizontal_recoil: 58
+    caliber: .50 AE
+    slots: [枪口, 瞄具]
+    desc: 大口径手炮，一枪破甲

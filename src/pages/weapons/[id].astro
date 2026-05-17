@@ -1,0 +1,35 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const { loadWeapons } = await import('../../data/utils');
+const allWeapons = loadWeapons();
+export function getStaticPaths() {
+  return allWeapons.map((w) => ({ params: { id: w.id }, props: { weapon: w } }));
+}
+const { weapon: w } = Astro.props;
+---
+
+<Layout title={w.name} description={w.desc}>
+  <a href="/weapons" class="text-sm text-primary-600 hover:underline mb-4 inline-block">← 返回武器库</a>
+  <div class="bg-white rounded-xl shadow-sm border p-6">
+    <div class="flex items-center justify-between mb-4">
+      <div>
+        <h1 class="text-3xl font-bold">{w.name}</h1>
+        <span class="text-sm bg-primary-100 text-primary-800 px-2 py-0.5 rounded mt-1 inline-block">{w.type}</span>
+      </div>
+      <span class="text-sm text-surface-500">{w.caliber}</span>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
+      <div class="bg-surface-50 p-3 rounded-lg"><div class="text-xs text-surface-500">伤害</div><div class="text-xl font-bold">{w.damage}</div></div>
+      <div class="bg-surface-50 p-3 rounded-lg"><div class="text-xs text-surface-500">射速（RPM）</div><div class="text-xl font-bold">{w.fire_rate}</div></div>
+      <div class="bg-surface-50 p-3 rounded-lg"><div class="text-xs text-surface-500">有效射程（m）</div><div class="text-xl font-bold">{w.effective_range}</div></div>
+      <div class="bg-surface-50 p-3 rounded-lg"><div class="text-xs text-surface-500">弹容量</div><div class="text-xl font-bold">{w.mag_capacity}</div></div>
+      <div class="bg-surface-50 p-3 rounded-lg"><div class="text-xs text-surface-500">垂直后座</div><div class="text-xl font-bold">{w.vertical_recoil}</div></div>
+      <div class="bg-surface-50 p-3 rounded-lg"><div class="text-xs text-surface-500">水平后座</div><div class="text-xl font-bold">{w.horizontal_recoil}</div></div>
+    </div>
+    <div class="mb-4">
+      <h3 class="font-bold mb-2">配件槽位</h3>
+      <div class="flex flex-wrap gap-2">{w.slots.map((s) => (<span class="bg-surface-100 text-sm px-3 py-1 rounded-full">{s}</span>))}</div>
+    </div>
+    <p class="text-surface-700">{w.desc}</p>
+  </div>
+</Layout>

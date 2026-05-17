@@ -1,0 +1,48 @@
+- id: vyron
+  name: 威龙
+  position: 突击
+  hp: 120
+  speed: 5
+  skill: 动力外骨骼 — 短距离爆发冲刺，提升移动速度和跳跃能力
+  passive: 快速换弹 — 换弹速度提升 20%
+  desc: 突击先锋，适合突破和近战
+- id: stinger
+  name: 蜂医
+  position: 支援
+  hp: 110
+  speed: 3
+  skill: 激素枪 — 发射治疗弹为队友恢复生命值
+  passive: 快速救援 — 扶起倒地队友速度提升 30%
+  desc: 团队续航核心，治疗支援位
+- id: shepherd
+  name: 牧羊人
+  position: 工程
+  hp: 130
+  speed: 2
+  skill: 声波震慑 — 释放定向声波，眩晕并暴露敌人位置
+  passive: 减伤 — 受到爆炸伤害降低 25%
+  desc: 推进和反架点的工程兵
+- id: luna
+  name: 露娜
+  position: 侦察
+  hp: 100
+  speed: 4
+  skill: 侦察箭 — 射出探测箭，标记范围内所有敌人
+  passive: 警戒 — 被敌人瞄准时获得方向提示
+  desc: 侦察核心，掌控敌方动向
+- id: d_wolf
+  name: 红狼
+  position: 突击
+  hp: 115
+  speed: 5
+  skill: 战术滑铲 — 快速滑铲并可以开火
+  passive: 敏捷 — 冲刺时受击判定缩小
+  desc: 高机动突击，适合快速突破
+- id: hydra
+  name: 九头蛇
+  position: 工程
+  hp: 140
+  speed: 1
+  skill: 部署掩体 — 展开可摧毁的战术盾牌
+  passive: 厚重 — 被击中时摇晃减少 40%
+  desc: 重装推进，正面攻坚

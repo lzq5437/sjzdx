@@ -1,0 +1,28 @@
+- { name: RIP, caliber: 9x19mm, pen_level: 0, damage_ratio: "130%", flesh_damage: 36, armor_pen: 35 }
+- { name: PSO, caliber: 9x19mm, pen_level: 1, damage_ratio: "100%", flesh_damage: 28, armor_pen: 35 }
+- { name: Pst, caliber: 9x19mm, pen_level: 2, damage_ratio: "100%", flesh_damage: 28, armor_pen: 35 }
+- { name: AP6.3, caliber: 9x19mm, pen_level: 3, damage_ratio: "100%", flesh_damage: 28, armor_pen: 35 }
+- { name: PBP, caliber: 9x19mm, pen_level: 4, damage_ratio: "100%", flesh_damage: 28, armor_pen: 35 }
+- { name: RIP, caliber: .45 ACP, pen_level: 0, damage_ratio: "130%", flesh_damage: 42, armor_pen: 28 }
+- { name: HS, caliber: .45 ACP, pen_level: 1, damage_ratio: "100%", flesh_damage: 32, armor_pen: 28 }
+- { name: JHP, caliber: .45 ACP, pen_level: 2, damage_ratio: "100%", flesh_damage: 32, armor_pen: 28 }
+- { name: FMJ, caliber: .45 ACP, pen_level: 3, damage_ratio: "100%", flesh_damage: 32, armor_pen: 28 }
+- { name: AP, caliber: .45 ACP, pen_level: 4, damage_ratio: "100%", flesh_damage: 32, armor_pen: 28 }
+- { name: R37.F, caliber: 5.7x28mm, pen_level: 0, damage_ratio: "130%", flesh_damage: 42, armor_pen: 35 }
+- { name: SS198LF, caliber: 5.7x28mm, pen_level: 1, damage_ratio: "100%", flesh_damage: 32, armor_pen: 35 }
+- { name: SS197SR, caliber: 5.7x28mm, pen_level: 2, damage_ratio: "100%", flesh_damage: 32, armor_pen: 35 }
+- { name: L191, caliber: 5.7x28mm, pen_level: 3, damage_ratio: "100%", flesh_damage: 32, armor_pen: 35 }
+- { name: SS193, caliber: 5.7x28mm, pen_level: 4, damage_ratio: "100%", flesh_damage: 32, armor_pen: 35 }
+- { name: SS190, caliber: 5.7x28mm, pen_level: 5, damage_ratio: "100%", flesh_damage: 32, armor_pen: 35 }
+- { name: M855, caliber: 5.56x45mm, pen_level: 3, damage_ratio: "100%", flesh_damage: 27, armor_pen: 32 }
+- { name: M855A1, caliber: 5.56x45mm, pen_level: 4, damage_ratio: "100%", flesh_damage: 27, armor_pen: 32 }
+- { name: M995, caliber: 5.56x45mm, pen_level: 5, damage_ratio: "100%", flesh_damage: 27, armor_pen: 32 }
+- { name: PS, caliber: 7.62x39mm, pen_level: 3, damage_ratio: "100%", flesh_damage: 34, armor_pen: 36 }
+- { name: BP, caliber: 7.62x39mm, pen_level: 4, damage_ratio: "100%", flesh_damage: 34, armor_pen: 36 }
+- { name: AP, caliber: 7.62x39mm, pen_level: 5, damage_ratio: "100%", flesh_damage: 34, armor_pen: 36 }
+- { name: M80, caliber: 7.62x51mm, pen_level: 4, damage_ratio: "100%", flesh_damage: 39, armor_pen: 42 }
+- { name: M62, caliber: 7.62x51mm, pen_level: 5, damage_ratio: "100%", flesh_damage: 39, armor_pen: 42 }
+- { name: M61, caliber: 7.62x51mm, pen_level: 6, damage_ratio: "100%", flesh_damage: 39, armor_pen: 42 }
+- { name: LPS, caliber: 7.62x54R, pen_level: 4, damage_ratio: "100%", flesh_damage: 56, armor_pen: 52 }
+- { name: BT, caliber: 7.62x54R, pen_level: 5, damage_ratio: "100%", flesh_damage: 56, armor_pen: 52 }
+- { name: SNB, caliber: 7.62x54R, pen_level: 6, damage_ratio: "100%", flesh_damage: 56, armor_pen: 52 }

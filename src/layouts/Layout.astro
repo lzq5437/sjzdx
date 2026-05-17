@@ -1,0 +1,40 @@
+---
+import '../styles/global.css';
+export interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title} | 三角洲行动攻略站</title>
+    <meta name="description" content={description} />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-surface-50 text-surface-800 font-sans antialiased">
+    <nav class="bg-surface-900 text-white sticky top-0 z-50 shadow-lg">
+      <div class="max-w-6xl mx-auto px-4 h-14 flex items-center gap-6 text-sm font-medium">
+        <a href="/" class="text-lg font-bold tracking-tight">△ 三角洲攻略</a>
+        <a href="/weapons" class="hover:text-blue-300 transition">武器库</a>
+        <a href="/ammo" class="hover:text-blue-300 transition">弹药数据</a>
+        <a href="/operators" class="hover:text-blue-300 transition">干员</a>
+        <a href="/maps" class="hover:text-blue-300 transition">地图</a>
+        <a href="/guides" class="hover:text-blue-300 transition">攻略</a>
+      </div>
+    </nav>
+    <main class="max-w-6xl mx-auto px-4 py-8">
+      <slot />
+    </main>
+    <footer class="bg-surface-900 text-surface-400 text-sm py-8 mt-12">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <p>三角洲行动攻略站 — 数据仅供参考，以游戏内实际为准</p>
+        <p class="mt-1">本站为玩家社区站点，与腾讯游戏 / 天美工作室无关</p>
+      </div>
+    </footer>
+  </body>
+</html>

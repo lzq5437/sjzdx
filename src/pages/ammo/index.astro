@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const { loadAmmo } = await import('../../data/utils');
+const ammo = loadAmmo();
+const calibers = [...new Set(ammo.map((a) => a.caliber))];
+---
+
+<Layout title="弹药数据" description="三角洲行动全弹药穿透等级与伤害数据表">
+  <h1 class="text-3xl font-bold mb-2">弹药穿透表</h1>
+  <p class="text-surface-600 mb-6">各口径弹药穿透等级、伤害倍率与护甲穿透值</p>
+  {calibers.map((cal) => {
+    const filtered = ammo.filter((a) => a.caliber === cal);
+    return (
+      <section class="mb-8">
+        <h2 class="text-lg font-bold mb-2 border-b pb-1">{cal}</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm bg-white rounded-lg shadow-sm border">
+            <thead class="bg-surface-100">
+              <tr>
+                <th class="text-left px-3 py-2">弹药</th>
+                <th class="text-left px-3 py-2">穿透等级</th>
+                <th class="text-left px-3 py-2">伤害倍率</th>
+                <th class="text-left px-3 py-2">肉伤</th>
+                <th class="text-left px-3 py-2">护甲穿透</th>
+              </tr>
+            </thead>
+            <tbody>
+              {filtered.map((a) => (
+                <tr class="border-t hover:bg-surface-50">
+                  <td class="px-3 py-2 font-medium">{a.name}</td>
+                  <td class="px-3 py-2">
+                    <span class={`inline-block px-2 py-0.5 rounded text-xs font-bold ${a.pen_level >= 4 ? 'bg-red-100 text-red-800' : a.pen_level >= 2 ? 'bg-yellow-100 text-yellow-800' : 'bg-green-100 text-green-800'}`}>T{a.pen_level}</span>
+                  </td>
+                  <td class="px-3 py-2">{a.damage_ratio}</td>
+                  <td class="px-3 py-2">{a.flesh_damage}</td>
+                  <td class="px-3 py-2">{a.armor_pen}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    );
+  })}
+</Layout>

@@ -1,0 +1,35 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const { loadOperators } = await import('../../data/utils');
+const operators = loadOperators();
+const positions = [...new Set(operators.map((o) => o.position))];
+---
+
+<Layout title="干员档案" description="三角洲行动全干员技能介绍与定位分析">
+  <h1 class="text-3xl font-bold mb-6">干员档案</h1>
+  {positions.map((pos) => {
+    const filtered = operators.filter((o) => o.position === pos);
+    return (
+      <section class="mb-10">
+        <h2 class="text-xl font-bold mb-3">{pos}型</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {filtered.map((o) => (
+            <div class="bg-white p-5 rounded-xl shadow-sm border">
+              <div class="flex items-center justify-between mb-2">
+                <h3 class="text-lg font-bold">{o.name}</h3>
+                <span class="text-xs bg-primary-100 text-primary-800 px-2 py-0.5 rounded">{o.position}</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2 mb-3 text-sm text-center">
+                <div class="bg-surface-50 rounded p-1"><span class="block font-bold">{o.hp}</span><span class="text-xs text-surface-500">生命</span></div>
+                <div class="bg-surface-50 rounded p-1"><span class="block font-bold">{'★'.repeat(o.speed)}</span><span class="text-xs text-surface-500">速度</span></div>
+              </div>
+              <div class="mb-2"><div class="text-xs text-surface-500">技能</div><div class="text-sm">{o.skill}</div></div>
+              <div class="mb-2"><div class="text-xs text-surface-500">被动</div><div class="text-sm">{o.passive}</div></div>
+              <p class="text-xs text-surface-600 mt-2">{o.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    );
+  })}
+</Layout>
